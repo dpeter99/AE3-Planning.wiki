@@ -16,3 +16,6 @@ Cerus based materials:
 | Redstone | | Electric Superconductor (in normal temperatures) | |
 | Sulfur (gunpowder) | | Burns Produces endothermic fire… cooling everything around it | |
 | Ender | | unstable, very low half-life, decays quickly, key element for late game | |
+
+Certus:
+Certus is behaving this way cause it contains minimal amout of debug_material. This can be extracted in late game to obtain a pure version of it.
