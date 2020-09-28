@@ -16,11 +16,11 @@ Just as well as you can have a single part interact with multiple blocks
 Parts can have different voxels for different connections (data, energy...)
 
 This import bus imports from both chests.
-https://cdn.discordapp.com/attachments/219142420112211981/439891333386076171/11.png
+![Wall cables](https://cdn.discordapp.com/attachments/219142420112211981/439891333386076171/11.png)
 
 And this export bus exports to all 4 furnaces it touches!
-https://media.discordapp.net/attachments/219142420112211981/439891430987792414/12.png
+![Wall cables](https://media.discordapp.net/attachments/219142420112211981/439891430987792414/12.png)
 
 
 The only pic I could find of the meteor falling. The video was on a site that no longer has it :(
-https://media.discordapp.net/attachments/219142420112211981/349640753183719434/meteorite.png?width=1278&height=677
+![Wall cables](https://media.discordapp.net/attachments/219142420112211981/349640753183719434/meteorite.png)
