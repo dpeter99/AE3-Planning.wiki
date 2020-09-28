@@ -36,7 +36,7 @@ https://github.com/AEModernMCPort/Applied-Energistics-3-ReOver/issues/2
 Network & Devices implementation on top of MIPA.
 A few devices exist for devices & networks testing purposes.
 Helped flesh out and point out flaws in the initial network simulation design, as well as develop and bug-proof voxel-level interfacing (through wavefront configuration).
-Deprecated, or rather frozen, as of separation into LANES.
+Deprecated, or rather frozen, as of separation into [LANES](LANES).
 
 #### Halley
 “Meteorites. That fall from the sky.”
