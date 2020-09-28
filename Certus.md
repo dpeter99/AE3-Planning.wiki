@@ -14,7 +14,7 @@ Cerus based materials:
 | --- | --- | --- | --- |
 | Quartz | | Optical superconductor | |
 | Redstone | | Electric Superconductor (in normal temperatures) | |
-| Sulfur (gunpowder) | | Burns Produces endothermic fire… cooling everything around it | |
+| Sulfur (gunpowder) | | Burns producing endothermic fire… cooling everything around it | |
 | Ender | | unstable, very low half-life, decays quickly, key element for late game | |
 
 Certus:
